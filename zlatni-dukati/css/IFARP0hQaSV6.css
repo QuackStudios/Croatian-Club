@@ -1,4 +1,13 @@
 @charset "UTF-8";
+
+
+@import url('https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&display=swap');
+
+body {
+    font-family: nobel, 'Jost', 'Helvetica Neue',
+                 Helvetica, Arial, sans-serif;
+}
+
 .slick-slider {
   -webkit-touch-callout: none;
   -webkit-tap-highlight-color: transparent;
